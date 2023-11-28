@@ -1,7 +1,7 @@
 ## Alternatives
 in PHP ecosystem
 
-### https://php-decimal.io/
+### https://php-decimal.github.io/#introduction
 It didnt install on Linux/Mac for PHP 7.2+ and as such is too much of a hazzle to get servers to work with this PHP extension. It would be twice as fast as this library, but doesn't seem maintained enough to rely upon for business use cases.
 
 ### https://github.com/moneyphp/money
